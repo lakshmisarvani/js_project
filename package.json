@@ -1,0 +1,16 @@
+{
+  "name": "travila-capstone",
+  "version": "1.0.0",
+  "description": "Travila - AI-powered travel landing page with chatbot, PWA, dynamic content, live search",
+  "main": "index.html",
+  "scripts": {
+    "build": "echo 'Build complete (using Tailwind CDN - no build needed)'",
+    "start": "live-server --port=5000 --no-browser --wait=1000"
+  },
+  "keywords": ["travel", "pwa", "ai", "responsive", "tailwind"],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}

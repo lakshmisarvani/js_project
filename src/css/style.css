@@ -1,0 +1,320 @@
+:root {
+  --accent: #FFD600;
+  --muted: #f3f7f9;
+}
+
+.card-radius {
+  border-radius: 12px;
+}
+/* ===== HERO BACKGROUND ===== */
+.hero {
+  background-color: #fff;
+}
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-repeat: no-repeat;
+  background-position: right -80px bottom -40px;
+  background-size: 720px auto;
+  /* use your wave/shape */
+  background-image: url("assets/images/border.png");
+  opacity: 1;
+}
+
+/* ===== HERO IMAGE (right) ===== */
+.hero-girl {
+  position: relative;
+  width: 520px;
+  max-width: 95%;
+  height: auto;
+  display: block;
+  margin-inline: auto;
+  transform: translateY(20px);
+  filter: drop-shadow(0 24px 32px rgba(0,0,0,.12));
+}
+@media (min-width: 1024px) {
+  .hero-girl {
+    position: absolute;
+    right: -40px;
+    bottom: -10px;
+    transform: none;
+  }
+}
+
+/* ===== BOOKING CARD ===== */
+.booking-card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,.08);
+  padding: 16px;
+}
+.booking-tabs {
+  display: flex;
+  gap: 8px;
+  padding: 6px;
+  background: #f5f6f7;
+  border-radius: 999px;
+  width: fit-content;
+}
+.booking-tabs .tab {
+  border: 0;
+  background: transparent;
+  font-weight: 600;
+  font-size: 14px;
+  color: #6b7280; /* gray-500 */
+  padding: 8px 14px;
+  border-radius: 999px;
+  cursor: pointer;
+}
+.booking-tabs .tab.is-active {
+  background: #111827; /* gray-900/black */
+  color: #fff;
+}
+
+.booking-fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr auto;
+  gap: 12px;
+  margin-top: 14px;
+}
+@media (max-width: 640px) {
+  .booking-fields {
+    grid-template-columns: 1fr;
+  }
+}
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.field-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #6b7280; /* gray-500 */
+}
+.field-input {
+  display: block;
+  width: 100%;
+  border: 1px solid #e5e7eb; /* gray-200 */
+  border-radius: 12px;
+  padding: 12px 14px;
+  font-size: 14px;
+  color: #111827;
+  background: #fff;
+  outline: none;
+}
+.field-input:focus {
+  border-color: #f59e0b; /* amber-500 */
+  box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.25);
+}
+.search-btn {
+  align-self: end;
+  background: #111827;
+  color: #fff;
+  border: 0;
+  border-radius: 12px;
+  padding: 12px 22px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background .15s ease, transform .15s ease;
+}
+.search-btn:hover { background: #0b0f1a; }
+.search-btn:active { transform: translateY(1px); }
+
+/* ===== RATING BADGE ===== */
+.rating-badge {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #fff;
+  border-radius: 999px;
+  padding: 8px 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,.08);
+}
+.rating-avatars {
+  display: flex;
+  align-items: center;
+}
+.rating-avatars img {
+  width: 36px;
+  height: 36px;
+  border-radius: 999px;
+  object-fit: cover;
+  border: 2px solid #fff;
+  box-shadow: 0 2px 6px rgba(0,0,0,.12);
+}
+.rating-text { line-height: 1.1; }
+.rating-score {
+  font-weight: 700;
+  color: #111827;
+  font-size: 14px;
+}
+.rating-reviews {
+  font-size: 12px;
+  color: #6b7280;
+}
+.rating-stars {
+  display: block;
+  height: 14px;
+  margin-top: 4px;
+}
+
+/* ===== HOTLINE PILL ===== */
+.hotline-pill {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #fff;
+  border-radius: 16px;
+  padding: 10px 14px;
+  box-shadow: 0 8px 20px rgba(0,0,0,.08);
+}
+.hotline-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 999px;
+  background: #ff3b2f; /* vivid red/orange */
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+.hotline-icon img {
+  width: 22px; height: 22px; object-fit: contain; filter: brightness(0) invert(1);
+}
+.hotline-title {
+  font-size: 12px;
+  color: #6b7280;
+  margin-bottom: 2px;
+}
+.hotline-number {
+  font-size: 16px;
+  font-weight: 800;
+  color: #111827;
+  text-decoration: none;
+}
+
+/* ===== PAYMENT LOGOS STRIP ===== */
+.shadow-soft {
+  box-shadow: 0 6px 20px rgba(16, 24, 40, 0.06);
+}
+
+body {
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+} */
+.card-hover-glow:hover {
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15) !important;
+  transform: scale(1.05);
+  border: 1px solid #fbbf24; 
+}
+#toursGrid img,
+#blogGrid img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.hero-img {
+  width: 100%;
+  max-width: 420px;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  object-fit: cover;
+}
+
+.hero-slide {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: none;
+}
+
+.hero-slide.active {
+  display: block;
+}
+
+.tabs-section {
+  padding: 40px;
+}
+
+.tab-btn {
+  padding: 10px 20px;
+  border-radius: 6px;
+  background: #e5e7eb;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.tab-btn.active {
+  background: #111827;
+  color: white;
+}
+
+.tab-content {
+  display: none;
+  margin-top: 20px;
+  text-align: center;
+}
+
+.tab-content.active {
+  display: block;
+}
+
+
+.payment-logos img {
+  height: 40px;
+  object-fit: contain;
+}
+.scrollbar-hide {
+    -ms865-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+
+  .testimonial-card {
+    @apply flex-shrink-0 w-full sm:w-80 bg-white rounded-2xl p-6 shadow-md border border-transparent transition-all duration-300 cursor-pointer snap-start;
+  }
+  .testimonial-card:hover {
+    @apply shadow-xl scale-105 border-yellow-300 z-10;
+  }
+
+#testimonials .testimonial-card img,
+#testimonials .testimonial-card .avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 9999px;
+  object-fit: cover;
+}
+
+
+#testimonials {
+  -webkit-overflow-scrolling: touch;
+}
+
+
+@media (max-width: 640px) {
+  #toursGrid img,
+  #blogGrid img {
+    height: 180px;
+  }
+}
+.travila-install-btn 
+{
+   animation: none !important; 
+  }
